@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 061｜Visual Memory Notebook: reorganises a photo into three to six related memory fragments around one theme — the subject, a detail, a gesture, part of the setting or a symbol the photo suggests (sound as ripples, distance as a line, a feeling as a cloud) — in light, slightly naive cut paper, gouache, oil pastel and Risograph flat shapes, scattered with controlled improvisation over a near-white ground with wide whitespace, never in a grid. Soft, airy healing colours with a few clearer colours from the photo; a few handwritten notes may link fragments. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-061 or asks for a visual diary page, scattered memory fragments or cut-paper Risograph collage from a photo.",
-  "short_description": "视觉记忆簿：把照片拆成三到六个散落而彼此呼应的剪纸色块片段，像一页私人视觉日记",
+  "short_description": "淡彩碎画片·即兴排版·心情剪报：把照片拆成三到六个散落而彼此呼应的剪纸色块片段，像一页私人视觉日记",
   "zh-CN": {
-    "name": "视觉记忆簿",
+    "name": "淡彩碎画片·即兴排版·心情剪报",
+    "old_name": "视觉记忆簿",
+    "open": "粉蜡蹭过粗纹纸的沙沙声刚落，纸胶带又把碎图贴了上去。原图就这么拆成几个片段，散在浅白纸面上。",
+    "points": [
+      {
+        "title": "把哭脸从屏幕里撕出来",
+        "text": "头戴显示器那张，成品把屏幕里的哭脸单独撕成一张黑白纸片，粘上蓝胶带，比屏幕里那张大了一圈。皱起的眉和喊开的嘴都凑到眼前，像忽然喊出了声。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "给秋千留出摆动的空档",
+        "text": "骷髅荡秋千那张，枝叶、草地和铁桶围在四周，脚边却空出一片纸，勾了几道细弧线。有了这片空档，弧线顺着小腿往外伸，秋千就像在往前荡。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "颜色分成两班岗：浅纸底和淡色块托底，承住碎图和短句。少量鲜亮跳色抢眼，落在黄镜片或橙枫叶上。写提示词先压淡底色，再留少量跳色。",
+    "trick_prompt": "浅纸底大留白托底，画面拆成几个粉蜡孔版印刷片段即兴排布；整体淡彩，只留少量原图亮色作跳色，配手写短句。",
+    "when": "带小道具的照片合适：戴黄墨镜的人、落叶里的秋千，或一幅小画。",
     "tagline": "把照片重组成几块散落在纸面上、彼此呼应的视觉记忆片段。",
     "look": "围绕一个主题，从照片里提炼三到六个片段：主体本身、一个局部、一个动作、一段环境，或由照片联想到的象征形，比如把声音画成波纹、距离画成一条线、情绪画成一朵云或一块光斑。造型是轻盈稚拙的剪纸、水粉、粉蜡和 Risograph、丝网式平涂，形体大胆概括，轮廓有手工误差。片段大小、角度、间距各不相同，散落在接近白色的浅色底上，留白很大，不用宫格，看似随手其实有隐藏的观看路径。颜色是柔和通透的治愈色：浅粉蓝、奶油白、灰绿、奶杏、腮红粉、柔桃，再留几处更清楚的原图颜色。文字像手写观察笔记，可以散在片段之间，甚至连起两个图形。",
     "traits": [
