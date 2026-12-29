@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 061｜Visual Memory Notebook
+# XXD Panel 061｜Pastel Fragments · Improvised Layout · Mood Scrapbook
 
 **Reorganises your photo into a few scattered memory fragments that echo one another across the page.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+You can almost hear soft pastel scraping over rough paper before strips of paper tape pin down the torn scraps. The original photo breaks into a few fragments, scattered across a pale off-white sheet.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Tearing the crying face out of the screen"><br><strong>Tearing the crying face out of the screen</strong><br>In the one with a monitor for a head, the crying face inside the screen gets torn out as a separate black-and-white scrap and stuck down with blue tape, a size larger than the face on the monitor. The furrowed brows and wide-open, shouting mouth come right up close, as if someone had just cried out.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Leaving room for the swing to move"><br><strong>Leaving room for the swing to move</strong><br>In the one with the skeleton on a swing, branches, leaves, grass and a metal bucket sit all around it, yet the paper around its feet is left bare with just a few thin curved lines. That open space gives the arcs room to sweep out along its shins, making the swing feel like it is moving forward.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Colour splits into two jobs. A pale paper ground and soft colour blocks form a quiet base, carrying the fragments and short phrases. A few bright accents catch the eye, landing on yellow lenses or orange maple leaves. When prompting, mute the base colours first, then leave just a few spots bright.
+
+Copy this line:
+
+> Pale paper background with generous open space, the image split into a few soft pastel and risograph print fragments in an improvised layout; pale colours overall, keeping only a few bright colours from the original photo as accents, paired with short handwritten phrases.
+
+**When to use it:** Works well for photos with small props: someone in yellow sunglasses, a swing among fallen leaves or a small painting.
+
+**Formerly:** Visual Memory Notebook<br>**Keywords:** Selective memory · Three to six fragments · Cut-paper colour shapes · Risograph · Improvised editorial layout · Soothing palette
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 061 prompt.
 
-- **What it looks like:** Around one theme, three to six fragments are drawn from the photo: the subject itself, a detail, a gesture, a piece of the setting, or a symbol the photo suggests, such as sound as ripples, distance as a line or a feeling as a cloud or a patch of light. They are made in light, slightly naive cut paper, gouache, oil pastel and Risograph or screen-print flat colour, with bold simplified shapes and small handmade wobbles in the outlines. The fragments differ in size, angle and spacing and are scattered over a near-white ground with wide whitespace, never in a grid, looking casual but following a hidden path for the eye. Colours are soft, airy and soothing, such as pale blue, cream, sage, apricot, blush pink and soft peach, with a few clearer colours kept from the photo. Text reads like handwritten observation notes and may sit between fragments or even link two of them.
-- **Keywords:** Selective memory · Three to six fragments · Cut-paper colour shapes · Risograph · Improvised editorial layout · Soothing palette
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

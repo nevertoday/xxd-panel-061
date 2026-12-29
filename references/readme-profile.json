@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 061｜Visual Memory Notebook: reorganises a photo into three to six related memory fragments around one theme — the subject, a detail, a gesture, part of the setting or a symbol the photo suggests (sound as ripples, distance as a line, a feeling as a cloud) — in light, slightly naive cut paper, gouache, oil pastel and Risograph flat shapes, scattered with controlled improvisation over a near-white ground with wide whitespace, never in a grid. Soft, airy healing colours with a few clearer colours from the photo; a few handwritten notes may link fragments. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-061 or asks for a visual diary page, scattered memory fragments or cut-paper Risograph collage from a photo.",
+  "skill_description": "XXD Panel 061｜Pastel Fragments · Improvised Layout · Mood Scrapbook: reorganises a photo into three to six related memory fragments around one theme — the subject, a detail, a gesture, part of the setting or a symbol the photo suggests (sound as ripples, distance as a line, a feeling as a cloud) — in light, slightly naive cut paper, gouache, oil pastel and Risograph flat shapes, scattered with controlled improvisation over a near-white ground with wide whitespace, never in a grid. Soft, airy healing colours with a few clearer colours from the photo; a few handwritten notes may link fragments. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-061 or asks for a visual diary page, scattered memory fragments or cut-paper Risograph collage from a photo. Formerly Visual Memory Notebook.",
   "short_description": "淡彩碎画片·即兴排版·心情剪报：把照片拆成三到六个散落而彼此呼应的剪纸色块片段，像一页私人视觉日记",
   "zh-CN": {
     "name": "淡彩碎画片·即兴排版·心情剪报",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Visual Memory Notebook",
+    "name": "Pastel Fragments · Improvised Layout · Mood Scrapbook",
+    "old_name": "Visual Memory Notebook",
+    "open": "You can almost hear soft pastel scraping over rough paper before strips of paper tape pin down the torn scraps. The original photo breaks into a few fragments, scattered across a pale off-white sheet.",
+    "points": [
+      {
+        "title": "Tearing the crying face out of the screen",
+        "text": "In the one with a monitor for a head, the crying face inside the screen gets torn out as a separate black-and-white scrap and stuck down with blue tape, a size larger than the face on the monitor. The furrowed brows and wide-open, shouting mouth come right up close, as if someone had just cried out.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "Leaving room for the swing to move",
+        "text": "In the one with the skeleton on a swing, branches, leaves, grass and a metal bucket sit all around it, yet the paper around its feet is left bare with just a few thin curved lines. That open space gives the arcs room to sweep out along its shins, making the swing feel like it is moving forward.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "Colour splits into two jobs. A pale paper ground and soft colour blocks form a quiet base, carrying the fragments and short phrases. A few bright accents catch the eye, landing on yellow lenses or orange maple leaves. When prompting, mute the base colours first, then leave just a few spots bright.",
+    "trick_prompt": "Pale paper background with generous open space, the image split into a few soft pastel and risograph print fragments in an improvised layout; pale colours overall, keeping only a few bright colours from the original photo as accents, paired with short handwritten phrases.",
+    "when": "Works well for photos with small props: someone in yellow sunglasses, a swing among fallen leaves or a small painting.",
     "tagline": "Reorganises your photo into a few scattered memory fragments that echo one another across the page.",
     "look": "Around one theme, three to six fragments are drawn from the photo: the subject itself, a detail, a gesture, a piece of the setting, or a symbol the photo suggests, such as sound as ripples, distance as a line or a feeling as a cloud or a patch of light. They are made in light, slightly naive cut paper, gouache, oil pastel and Risograph or screen-print flat colour, with bold simplified shapes and small handmade wobbles in the outlines. The fragments differ in size, angle and spacing and are scattered over a near-white ground with wide whitespace, never in a grid, looking casual but following a hidden path for the eye. Colours are soft, airy and soothing, such as pale blue, cream, sage, apricot, blush pink and soft peach, with a few clearer colours kept from the photo. Text reads like handwritten observation notes and may sit between fragments or even link two of them.",
     "traits": [
@@ -65,16 +82,33 @@
     ]
   },
   "ja": {
-    "name": "ビジュアル記憶帳",
-    "tagline": "写真を、紙の上に散らばって響き合ういくつかの視覚的な記憶のかけらに組み直します。",
+    "name": "淡彩の断片・即興レイアウト・気分のスクラップ帳",
+    "old_name": "ビジュアル記憶帳",
+    "open": "目の粗い紙をパステルがさらさらとこする音がやむと、今度はマスキングテープで絵が貼られていきます。元の写真はこうしていくつかの断片に分かれ、オフホワイトの紙面に散らばります。",
+    "points": [
+      {
+        "title": "画面から泣き顔をちぎり出す",
+        "text": "モニターを頭にかぶった1枚では、画面の泣き顔だけをちぎり出し、1枚のモノクロの紙片として青いテープで留めています。画面の中のものよりひと回り大きめです。寄せた眉と叫ぶように開いた口が目の前に迫り、まるで突然、声を上げたように見えます。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "ブランコが揺れる余白を残す",
+        "text": "ガイコツがブランコに乗る1枚では、枝や葉、草地、鉄のバケツがまわりを囲んでいるのに、足元だけ紙を白く空けて細い弧を何本か描いています。この余白があるおかげで、弧がすねに沿って外へ伸び、ブランコが前へ揺れているように見えます。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "色には2つの役割を持たせています。明るい紙の地色と淡い色面が土台となり、断片や短い言葉を受け止めます。鮮やかな差し色は、黄色いレンズやオレンジ色の楓の葉などに少量だけ置いて目を引きます。プロンプトを書くときは、まず地色と全体のトーンを淡く抑え、差し色だけ少し残すよう指定してみてください。",
+    "trick_prompt": "オフホワイトの紙面と広い余白を土台に、画面をパステルとリソグラフ印刷によるいくつかの断片に分けて即興レイアウトで配置。全体は淡彩でまとめ、元の写真の明るい色を少量だけ差し色として残し、手書きの短い言葉を添える。",
+    "when": "小道具が写った写真に向いています。黄色いサングラスをかけた人、落ち葉の中のブランコ、小さな絵1枚などです。",
+    "tagline": "写真をいくつかの断片に分け、互いに響き合う視覚的な記憶として紙面に散りばめます。",
     "look": "一つのテーマを軸に、写真から三〜六のかけらを取り出します。主役そのもの、部分、仕草、周囲の一部、あるいは写真から連想した象徴の形。たとえば音を波紋に、距離を一本の線に、気持ちを雲や光の粒にします。形づくりは軽やかで素朴な切り紙、ガッシュ、オイルパステル、リソグラフやシルクスクリーン風のベタ塗りで、形は大胆にまとめ、輪郭には手作りの揺れがあります。かけらは大きさ、角度、間隔がそれぞれ違い、ほぼ白の淡い地に散らばって余白は大きく、格子には並べません。何気なく見えて、目の通り道がひそかに設計されています。色は柔らかく澄んだ癒しの色で、淡い青、生成り、セージ、杏色、ブラッシュピンク、柔らかなピーチに、写真のはっきりした色を少し残します。文字は手書きの観察メモのようで、かけらのあいだに散ったり、二つの形をつないだりします。",
     "traits": [
-      "選びとった記憶",
-      "三〜六のかけら",
+      "選択的な記憶",
+      "3〜6つの断片",
       "切り紙の色面",
-      "リソグラフ",
-      "即興の編集レイアウト",
-      "癒しのパレット"
+      "リソグラフ印刷",
+      "即興レイアウト",
+      "心が和む配色"
     ],
     "good": [
       "音や動きや匂いを連想させる暮らしの場面：海辺、朝市、雨の通り、台所での料理",
@@ -88,15 +122,32 @@
     ]
   },
   "ko": {
-    "name": "시각 기억 노트",
-    "tagline": "사진을 종이 위에 흩어져 서로 울리는 몇 개의 시각적 기억 조각으로 다시 짭니다.",
+    "name": "연한 색 그림 조각 · 즉흥 레이아웃 · 마음 스크랩북",
+    "old_name": "시각 기억 노트",
+    "open": "거친 종이 결 위로 파스텔이 사각사각 스치더니, 이내 종이 테이프가 그림 조각을 붙여 놓았어요. 원본 사진이 그렇게 몇 조각으로 나뉘어 밝은 흰빛 종이 위에 흩어져 있어요.",
+    "points": [
+      {
+        "title": "화면 밖으로 뜯어낸 우는 얼굴",
+        "text": "모니터를 머리에 쓴 사진은, 완성된 그림에서 화면 속 우는 얼굴만 따로 뜯어내 흑백 종이 조각으로 만들고 파란 테이프로 붙여 놓았어요. 화면 안의 얼굴보다 한결 크게 키워 놓으니 찌푸린 눈썹과 크게 벌린 입이 눈앞으로 확 다가와요. 마치 갑자기 소리를 지른 것 같아요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "그네가 흔들릴 여백 남기기",
+        "text": "해골이 그네를 타는 그림은 나뭇가지와 잎, 잔디, 철 양동이가 둘레를 채우는데, 발치 쪽은 여백으로 비워 두고 가는 곡선 몇 줄을 그어 놓았어요. 이렇게 여백을 남겨 두니 곡선이 다리 아래쪽을 따라 바깥으로 뻗어 나가며, 그네가 앞으로 흔들리는 것처럼 보여요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "색을 두 역할로 나눠 쓰는 게 요령이에요. 연한 종이 바탕과 옅은 색면이 뒤를 받쳐 주며 그림 조각과 짧은 문장을 담아내고, 시선을 끄는 선명한 포인트 색은 노란 렌즈나 주황색 단풍잎에 조금만 얹어요. 프롬프트를 쓸 때도 바탕색은 먼저 연하게 눌러 두고, 포인트 색은 살짝만 남겨 두면 돼요.",
+    "trick_prompt": "여백이 넉넉한 연한 종이 바탕을 깔고, 화면을 몇 개의 파스텔 질감 리소그래프 인쇄 그림 조각으로 나누어 즉흥 레이아웃으로 배치함. 전체적으로 연한 색을 쓰고 원본 사진의 밝은 색만 조금 남겨 포인트 색으로 삼으며, 짧은 손글씨 문장을 곁들임.",
+    "when": "작은 소품이 들어간 사진에 잘 어울려요. 노란 선글라스를 쓴 사람이나 낙엽 속 그네, 작은 그림이 담긴 사진이 좋아요.",
+    "tagline": "사진을 종이 위에 흩어져 서로 호응하는 몇 개의 시각적 기억 조각으로 재구성합니다.",
     "look": "하나의 주제를 중심으로 사진에서 세 개에서 여섯 개의 조각을 뽑아냅니다. 주인공 자체, 한 부분, 한 동작, 주변의 일부, 혹은 사진에서 떠올린 상징 형태로, 예를 들어 소리를 물결로, 거리를 한 줄의 선으로, 감정을 구름이나 빛 조각으로 그립니다. 조형은 가볍고 천진한 종이 오리기, 과슈, 오일 파스텔, 리소그래프나 실크스크린 같은 평면 채색이며, 형태는 과감하게 줄이고 윤곽에는 손맛의 흔들림이 있습니다. 조각들은 크기, 각도, 간격이 저마다 다르고, 거의 흰 연한 바탕 위에 넓은 여백을 두고 흩어지며 격자로 늘어놓지 않습니다. 아무렇게나 둔 듯 보여도 눈이 지나갈 길이 숨어 있습니다. 색은 부드럽고 맑은 힐링 색으로 연한 파랑, 크림색, 세이지, 살구색, 블러시 핑크, 소프트 피치에 사진의 또렷한 색을 몇 군데 남깁니다. 글자는 손으로 쓴 관찰 메모처럼 조각 사이에 흩어지거나 두 형태를 이어 주기도 합니다.",
     "traits": [
-      "선택된 기억",
-      "3~6개의 조각",
+      "선택적 기억",
+      "3–6개 조각",
       "종이 오리기 색면",
       "리소그래프",
-      "즉흥 편집 레이아웃",
+      "즉흥 에디토리얼 레이아웃",
       "힐링 팔레트"
     ],
     "good": [
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "دفتر الذاكرة البصرية",
-    "tagline": "يعيد تنظيم صورتك في بضع شذرات ذاكرة متناثرة يتردد بعضها في بعض على الصفحة.",
+    "name": "قصاصات بألوان فاتحة · تخطيط ارتجالي · مفكرة مشاعر",
+    "old_name": "دفتر الذاكرة البصرية",
+    "open": "ما إن يهدأ حفيف أقلام الباستيل على الورق الخشن، حتى تُثبّت القصاصات فوقه بشريط لاصق ورقي. هكذا تتفكك الصورة الأصلية إلى عدة قصاصات متناثرة على سطح ورقي فاتح.",
+    "points": [
+      {
+        "title": "انتزاع الوجه الباكي من الشاشة",
+        "text": "في صورة الشخص الذي يضع شاشة على رأسه، ينتزع العمل الوجه الباكي من داخل الشاشة على شكل قصاصة ورقية ممزّقة بالأبيض والأسود. يثبّتها شريط لاصق أزرق، وتظهر أكبر حجماً من الوجه الذي بداخل الشاشة. وبذلك يقترب الحاجبان المقطّبان والفم المفتوح للصراخ من العين مباشرةً، كأن الصوت خرج فجأة.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "مساحة فارغة لحركة الأرجوحة",
+        "text": "في صورة الهيكل العظمي على الأرجوحة، تحيط الأغصان وأوراق الشجر والعشب والدلو المعدني بالمشهد من الجوانب، بينما تبقى مساحة من الورق فارغة عند القدمين. ورُسمت داخل هذا الفراغ بضعة أقواس رفيعة. بفضل هذه المساحة الفارغة، تمتد الأقواس إلى الخارج بمحاذاة الساقين، فتبدو الأرجوحة كأنها تندفع إلى الأمام.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "تنقسم الألوان إلى دورين: خلفية ورقية فاتحة وكتل لونية هادئة تسند القصاصات والعبارات القصيرة. أما الألوان الزاهية فتأتي بكمية قليلة لتلفت النظر، كما في العدسات الصفراء أو أوراق القيقب البرتقالية. عند كتابة الموجّه، اجعل الخلفية والكتل اللونية فاتحة وهادئة أولاً، ثم أبقِ لمسات قليلة من الألوان البارزة.",
+    "trick_prompt": "خلفية ورقية فاتحة بمساحة فارغة واسعة، وتتفكك الصورة إلى عدة قصاصات بأسلوب الباستيل وطباعة ريزوغراف موزّعة بتخطيط ارتجالي؛ ألوان فاتحة في المجمل مع إبقاء لمسات قليلة من ألوان الصورة الأصلية الزاهية كألوان بارزة، وعبارات قصيرة مكتوبة بخط اليد.",
+    "when": "يناسب الصور التي تضم أغراضاً صغيرة: شخص يرتدي نظارة شمسية صفراء، أو أرجوحة وسط أوراق شجر متساقطة، أو لوحة صغيرة.",
+    "tagline": "يعيد تركيب الصورة في بضع قصاصات من الذاكرة البصرية تتناثر على الورق وتتجاوب فيما بينها.",
     "look": "حول فكرة واحدة تُستخرج من الصورة ثلاث إلى ست شذرات: الموضوع نفسه، أو تفصيل، أو إيماءة، أو جزء من المكان، أو رمز توحي به الصورة، كأن يصير الصوت تموجات والمسافة خطاً والشعور سحابة أو بقعة ضوء. تُصنع بورق مقصوص وغواش وباستيل زيتي وألوان مسطحة على طريقة الريزوغراف أو الطباعة الحريرية، خفيفة وفيها شيء من السذاجة، بأشكال مبسطة جريئة وارتعاشات يدوية صغيرة في الحدود. تختلف الشذرات في الحجم والزاوية والمسافات، وتتناثر على أرضية قريبة من الأبيض مع فراغ واسع، بلا شبكة، فتبدو عفوية لكنها تتبع مساراً خفياً للعين. الألوان ناعمة هوائية مريحة، كالأزرق الفاتح والكريمي والأخضر المريمي والمشمشي والوردي الخجول والخوخي الناعم، مع بضعة ألوان أوضح من الصورة. النص يشبه ملاحظات مراقبة مكتوبة باليد، وقد يقع بين الشذرات أو يصل بين اثنتين منها.",
     "traits": [
       "ذاكرة انتقائية",
-      "ثلاث إلى ست شذرات",
-      "أشكال لونية من الورق المقصوص",
-      "ريزوغراف",
-      "تنضيد تحريري عفوي",
-      "ألوان مريحة"
+      "من 3 إلى 6 قصاصات",
+      "كتل لونية من الورق المقصوص",
+      "طباعة ريزوغراف",
+      "تخطيط تحريري ارتجالي",
+      "لوحة ألوان مريحة"
     ],
     "good": [
       "مشاهد يومية تستدعي أصواتاً أو حركة أو روائح: الشاطئ، سوق الصباح، شارع ممطر، الطبخ في المطبخ",
